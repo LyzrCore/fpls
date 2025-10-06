@@ -1,5 +1,5 @@
-**Lyzr’s FPLS Framework for Agentic AI ROI
-**
+# Lyzr’s FPLS Framework for Agentic AI ROI
+
 Swap the name to “Leiser” in the H1 if that’s your repo convention.
 
 Lyzr’s FPLS turns agent impact into a clear cause→effect chain: make work Faster (F), which raises Productivity (P), enabling Labor reduction/avoidance/redeployment (L), and producing measurable Savings (S). For CFO-grade rigor, we also track Revenue uplift and Risk avoidance, then risk-adjust benefits and net out TCO.
